@@ -1,0 +1,1490 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Raswanti Ice Cream Parlour & Fast Food Centre</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+:root{
+
+--pink:#FF4F81;
+--orange:#FF9F1C;
+--yellow:#FFD60A;
+--mint:#2EC4B6;
+--cream:#FFF8E8;
+--brown:#5C3D2E;
+--dark:#222;
+
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+background:var(--cream);
+overflow-x:hidden;
+
+}
+
+/* NAVBAR */
+
+nav{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+
+padding:20px 8%;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+background:rgba(255,248,232,.92);
+
+backdrop-filter:blur(20px);
+
+z-index:9999;
+
+}
+
+.logo{
+
+font-family:'Fredoka',cursive;
+font-size:2rem;
+font-weight:700;
+color:var(--pink);
+
+}
+
+nav ul{
+
+display:flex;
+list-style:none;
+gap:35px;
+
+}
+
+nav a{
+
+text-decoration:none;
+color:var(--dark);
+font-weight:600;
+
+}
+
+/* HERO */
+
+.hero{
+
+height:100vh;
+
+position:relative;
+
+display:flex;
+align-items:center;
+
+padding:0 8%;
+
+overflow:hidden;
+
+background:
+
+linear-gradient(
+135deg,
+#ff4f81,
+#ff9f1c,
+#ffd60a
+);
+
+}
+
+/* FLOATING FOOD */
+
+.food{
+
+position:absolute;
+font-size:50px;
+animation:float 6s infinite ease-in-out;
+opacity:.8;
+}
+
+.f1{
+top:15%;
+right:10%;
+}
+
+.f2{
+bottom:20%;
+right:20%;
+}
+
+.f3{
+top:25%;
+left:10%;
+}
+
+.f4{
+bottom:15%;
+left:20%;
+}
+
+@keyframes float{
+
+50%{
+transform:translateY(-20px);
+}
+
+}
+
+/* CONTENT */
+
+.hero-content{
+
+position:relative;
+z-index:5;
+max-width:800px;
+
+}
+
+.tag{
+
+display:inline-block;
+
+padding:12px 24px;
+
+background:rgba(255,255,255,.2);
+
+backdrop-filter:blur(10px);
+
+border-radius:50px;
+
+color:white;
+
+margin-bottom:25px;
+
+}
+
+.hero h1{
+
+font-family:'Fredoka',cursive;
+
+font-size:6rem;
+
+line-height:.95;
+
+color:white;
+
+margin-bottom:25px;
+
+}
+
+.hero h1 span{
+
+color:#fff8b3;
+
+}
+
+.hero p{
+
+font-size:1.1rem;
+
+line-height:2;
+
+color:white;
+
+margin-bottom:35px;
+
+max-width:700px;
+
+}
+
+.hero-buttons{
+
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+
+}
+
+.btn-primary{
+
+padding:18px 45px;
+
+background:white;
+
+color:var(--pink);
+
+font-weight:700;
+
+text-decoration:none;
+
+border-radius:50px;
+
+}
+
+.btn-secondary{
+
+padding:18px 45px;
+
+border:2px solid white;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:50px;
+
+font-weight:600;
+
+}
+
+/* INFO CARD */
+
+.info-card{
+
+position:absolute;
+
+right:8%;
+bottom:80px;
+
+width:350px;
+
+background:rgba(255,255,255,.2);
+
+backdrop-filter:blur(20px);
+
+padding:30px;
+
+border-radius:30px;
+
+color:white;
+
+z-index:5;
+
+}
+
+.info-card h3{
+
+margin-bottom:15px;
+
+font-family:'Fredoka',cursive;
+
+}
+
+/* ICE CREAM BOULEVARD */
+
+.boulevard{
+
+padding:120px 8%;
+
+background:white;
+
+}
+
+.section-title{
+
+font-family:'Fredoka',cursive;
+
+font-size:4.5rem;
+
+text-align:center;
+
+color:var(--pink);
+
+margin-bottom:20px;
+
+}
+
+.section-title span{
+
+color:var(--orange);
+
+}
+
+.section-sub{
+
+max-width:850px;
+
+margin:auto;
+
+text-align:center;
+
+line-height:2;
+
+color:#666;
+
+margin-bottom:80px;
+
+}
+
+.boulevard-grid{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:70px;
+
+align-items:center;
+
+}
+
+.boulevard-image img{
+
+width:100%;
+
+height:750px;
+
+object-fit:cover;
+
+border-radius:35px;
+
+}
+
+.boulevard-content h2{
+
+font-family:'Fredoka',cursive;
+
+font-size:3.5rem;
+
+color:var(--pink);
+
+margin-bottom:25px;
+
+}
+
+.boulevard-content p{
+
+line-height:2;
+
+margin-bottom:20px;
+
+color:#555;
+
+}
+
+.special-box{
+
+background:#FFF3F7;
+
+padding:30px;
+
+border-left:5px solid var(--pink);
+
+border-radius:15px;
+
+margin-top:25px;
+
+}
+
+/* STATS */
+
+.stats{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:25px;
+
+margin-top:80px;
+
+}
+
+.stat{
+
+background:#FFF7E5;
+
+padding:35px;
+
+border-radius:25px;
+
+text-align:center;
+
+}
+
+.stat h3{
+
+font-size:2.5rem;
+
+color:var(--orange);
+
+margin-bottom:10px;
+
+font-family:'Fredoka',cursive;
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px){
+
+.hero h1{
+font-size:4rem;
+}
+
+.boulevard-grid{
+grid-template-columns:1fr;
+}
+
+.stats{
+grid-template-columns:1fr 1fr;
+}
+
+.info-card{
+display:none;
+}
+
+nav ul{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+🍦 Raswanti
+</div>
+
+<ul>
+
+<li><a href="#burger">Burger Alley</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="food f1">🍦</div>
+<div class="food f2">🍔</div>
+<div class="food f3">🍕</div>
+<div class="food f4">🍟</div>
+
+<div class="hero-content">
+
+<div class="tag">
+🎡 Carnival Street Edition
+</div>
+
+<h1>
+
+Taste The
+<span>Fun Side</span>
+
+</h1>
+
+<p>
+
+Welcome to Raswanti Ice Cream Parlour & Fast Food Centre,
+your destination for delicious pizzas, burgers,
+sandwiches, fries, shakes, sweet corn and delightful
+ice cream treats.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#menu" class="btn-primary">
+
+Explore Menu
+
+</a>
+
+<a href="tel:09229808041" class="btn-secondary">
+
+Call Now
+
+</a>
+
+</div>
+
+</div>
+
+<div class="info-card">
+
+<h3>📍 Visit Raswanti</h3>
+
+<p>
+
+Shop No. 21,<br>
+Gandhi Complex,<br>
+Near Kamaniya,<br>
+Kareli,<br>
+Madhya Pradesh 487221
+
+</p>
+
+<br>
+
+<p>
+
+📞 09229808041
+
+</p>
+
+</div>
+
+</section>
+
+<section class="boulevard">
+
+<h2 class="section-title">
+
+🍦 Ice Cream
+<span>Boulevard</span>
+
+</h2>
+
+<p class="section-sub">
+
+A colorful world of fast food, refreshing beverages,
+crispy snacks and delightful desserts waiting for you.
+
+</p>
+
+<div class="boulevard-grid">
+
+<div class="boulevard-image">
+
+<img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1600&q=80">
+
+</div>
+
+<div class="boulevard-content">
+
+<h2>
+
+Sweet Treats & Fast Food
+
+</h2>
+
+<p>
+
+Enjoy cheesy pizzas, juicy burgers, crispy fries,
+grilled sandwiches and refreshing beverages all
+under one roof.
+
+</p>
+
+<p>
+
+Perfect for family outings, friends gatherings and
+late evening cravings.
+
+</p>
+
+<div class="special-box">
+
+🍕 Signature Pizzas<br>
+🍔 Loaded Burgers<br>
+🍟 Crispy Fries<br>
+🥤 Thick Shakes & Cold Coffee
+
+</div>
+
+</div>
+
+</div>
+
+<div class="stats">
+
+<div class="stat">
+<h3>50+</h3>
+<p>Menu Items</p>
+</div>
+
+<div class="stat">
+<h3>10+</h3>
+<p>Pizza Varieties</p>
+</div>
+
+<div class="stat">
+<h3>15+</h3>
+<p>Fast Food Items</p>
+</div>
+
+<div class="stat">
+<h3>100%</h3>
+<p>Fun Experience</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- PART A2 STARTS HERE -->
+
+<section id="burger" class="burger-alley">
+
+<div class="section-head">
+
+<h2>
+
+🍔 Burger
+<span>Alley</span>
+
+</h2>
+
+<p>
+
+Crispy, cheesy and loaded burgers made for every craving.
+
+</p>
+
+</div>
+
+<div class="burger-grid">
+
+<div class="burger-card">
+
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1600&q=80">
+
+<div class="burger-content">
+
+<h3>Cheese Burger</h3>
+
+<p>
+
+Loaded with fresh vegetables and melted cheese.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="burger-card">
+
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1600&q=80">
+
+<div class="burger-content">
+
+<h3>Crispy Burger</h3>
+
+<p>
+
+Crunchy, flavorful and packed with goodness.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="burger-card">
+
+<img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=1600&q=80">
+
+<div class="burger-content">
+
+<h3>Paneer Crispy Burger</h3>
+
+<p>
+
+A delicious fusion of crispy paneer and fresh veggies.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="pizza-plaza">
+
+<div class="pizza-left">
+
+<h2>
+
+🍕 Pizza
+<span>Plaza</span>
+
+</h2>
+
+<p>
+
+Freshly baked pizzas loaded with cheese,
+corn, paneer and delicious toppings.
+
+</p>
+
+<div class="pizza-list">
+
+<div class="pizza-item">🍕 Margherita Pizza</div>
+<div class="pizza-item">🧀 Double Cheese Pizza</div>
+<div class="pizza-item">🌽 Cheese Corn Pizza</div>
+<div class="pizza-item">🧀 Paneer Pizza</div>
+<div class="pizza-item">🌽 Paneer Corn Pizza</div>
+<div class="pizza-item">🍄 Mushroom Pizza</div>
+
+</div>
+
+</div>
+
+<div class="pizza-right">
+
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1600&q=80">
+
+</div>
+
+</section>
+
+<section class="fries-factory">
+
+<div class="factory-header">
+
+<h2>
+
+🍟 Fries
+<span>Factory</span>
+
+</h2>
+
+<p>
+
+Golden crispy fries prepared with exciting flavors.
+
+</p>
+
+</div>
+
+<div class="factory-grid">
+
+<div class="factory-card">
+
+<img src="https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=1600&q=80">
+
+<h3>French Fries</h3>
+
+</div>
+
+<div class="factory-card">
+
+<img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=1600&q=80">
+
+<h3>Peri Peri Fries</h3>
+
+</div>
+
+<div class="factory-card">
+
+<img src="https://images.unsplash.com/photo-1585109649139-366815a0d713?auto=format&fit=crop&w=1600&q=80">
+
+<h3>Masala Fries</h3>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="shake-station">
+
+<div class="shake-box">
+
+<h2>
+
+🥤 Shake
+<span>Station</span>
+
+</h2>
+
+<p>
+
+Cool down with thick shakes, cold coffee
+and refreshing beverages.
+
+</p>
+
+<div class="shake-grid">
+
+<div>🥤 Cold Coffee</div>
+<div>🍦 Vanilla Shake</div>
+<div>🍫 Oreo Shake</div>
+<div>🥛 Chocolate Shake</div>
+<div>🍹 Soft Drinks</div>
+<div>🧋 Special Shakes</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="menu-market-intro">
+
+<h2>
+
+🎡 Menu Market
+<span>Street</span>
+
+</h2>
+
+<p>
+
+Explore our complete collection of pizzas,
+burgers, sandwiches, fries, shakes, patties,
+sweet corn and beverages.
+
+</p>
+
+</section>
+
+<style>
+
+/* BURGER ALLEY */
+
+.burger-alley{
+padding:120px 8%;
+background:white;
+}
+
+.section-head{
+text-align:center;
+margin-bottom:70px;
+}
+
+.section-head h2{
+font-family:'Fredoka',cursive;
+font-size:5rem;
+color:var(--pink);
+}
+
+.section-head span{
+color:var(--orange);
+}
+
+.burger-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.burger-card{
+background:#FFF7E5;
+border-radius:30px;
+overflow:hidden;
+box-shadow:0 15px 30px rgba(0,0,0,.08);
+}
+
+.burger-card img{
+width:100%;
+height:350px;
+object-fit:cover;
+}
+
+.burger-content{
+padding:25px;
+}
+
+/* PIZZA PLAZA */
+
+.pizza-plaza{
+padding:120px 8%;
+background:#FFF8F2;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:70px;
+align-items:center;
+}
+
+.pizza-left h2{
+font-family:'Fredoka',cursive;
+font-size:5rem;
+color:var(--pink);
+}
+
+.pizza-left span{
+color:var(--orange);
+}
+
+.pizza-left p{
+line-height:2;
+margin:25px 0;
+}
+
+.pizza-list{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+}
+
+.pizza-item{
+background:white;
+padding:18px;
+border-radius:15px;
+font-weight:600;
+}
+
+.pizza-right img{
+width:100%;
+height:650px;
+object-fit:cover;
+border-radius:35px;
+}
+
+/* FRIES */
+
+.fries-factory{
+padding:120px 8%;
+background:white;
+}
+
+.factory-header{
+text-align:center;
+margin-bottom:60px;
+}
+
+.factory-header h2{
+font-family:'Fredoka',cursive;
+font-size:5rem;
+color:var(--pink);
+}
+
+.factory-header span{
+color:var(--orange);
+}
+
+.factory-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.factory-card{
+background:#FFF7E5;
+padding:20px;
+border-radius:25px;
+text-align:center;
+}
+
+.factory-card img{
+width:100%;
+height:280px;
+object-fit:cover;
+border-radius:20px;
+margin-bottom:15px;
+}
+
+/* SHAKE STATION */
+
+.shake-station{
+padding:140px 8%;
+
+background:
+linear-gradient(
+rgba(255,79,129,.9),
+rgba(255,159,28,.85)
+),
+url('https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=2200&q=80');
+
+background-size:cover;
+background-position:center;
+
+text-align:center;
+color:white;
+}
+
+.shake-box{
+max-width:1000px;
+margin:auto;
+}
+
+.shake-box h2{
+font-family:'Fredoka',cursive;
+font-size:5rem;
+margin-bottom:25px;
+}
+
+.shake-box span{
+color:#fff8b3;
+}
+
+.shake-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+margin-top:50px;
+}
+
+.shake-grid div{
+background:rgba(255,255,255,.15);
+padding:20px;
+border-radius:15px;
+backdrop-filter:blur(10px);
+}
+
+/* MENU INTRO */
+
+.menu-market-intro{
+padding:120px 8%;
+text-align:center;
+background:white;
+}
+
+.menu-market-intro h2{
+font-family:'Fredoka',cursive;
+font-size:5rem;
+color:var(--pink);
+}
+
+.menu-market-intro span{
+color:var(--orange);
+}
+
+.menu-market-intro p{
+max-width:850px;
+margin:25px auto 0;
+line-height:2;
+color:#555;
+}
+
+@media(max-width:1000px){
+
+.burger-grid,
+.factory-grid,
+.pizza-plaza,
+.shake-grid{
+grid-template-columns:1fr;
+}
+
+.section-head h2,
+.pizza-left h2,
+.factory-header h2,
+.shake-box h2,
+.menu-market-intro h2{
+font-size:3rem;
+}
+
+}
+
+</style>
+
+<!-- PART B STARTS HERE -->
+
+<section id="menu" class="market-menu">
+
+<div class="menu-header">
+
+<h2>
+
+🎡 Menu Market
+<span>Street</span>
+
+</h2>
+
+<p>
+
+Explore our delicious collection of pizzas, burgers,
+sandwiches, fries, patties, shakes, sweet corn and beverages.
+
+</p>
+
+</div>
+
+<div class="menu-grid">
+
+<!-- PIZZA -->
+
+<div class="menu-card">
+
+<h3>🍕 Pizza Corner</h3>
+
+<div class="menu-item"><span>Margherita Pizza</span><span>₹149</span></div>
+<div class="menu-item"><span>Double Cheese Pizza</span><span>₹199</span></div>
+<div class="menu-item"><span>Cheese Corn Pizza</span><span>₹199</span></div>
+<div class="menu-item"><span>Paneer Pizza</span><span>₹229</span></div>
+<div class="menu-item"><span>Paneer Corn Pizza</span><span>₹249</span></div>
+<div class="menu-item"><span>Mushroom Pizza</span><span>₹249</span></div>
+
+</div>
+
+<!-- BURGERS -->
+
+<div class="menu-card">
+
+<h3>🍔 Burger Alley</h3>
+
+<div class="menu-item"><span>Simple Burger</span><span>₹49</span></div>
+<div class="menu-item"><span>Cheese Burger</span><span>₹69</span></div>
+<div class="menu-item"><span>Double Cheese Burger</span><span>₹89</span></div>
+<div class="menu-item"><span>Crispy Burger</span><span>₹99</span></div>
+<div class="menu-item"><span>Paneer Crispy Burger</span><span>₹119</span></div>
+
+</div>
+
+<!-- SANDWICH -->
+
+<div class="menu-card">
+
+<h3>🥪 Sandwich Zone</h3>
+
+<div class="menu-item"><span>Simple Sandwich</span><span>₹69</span></div>
+<div class="menu-item"><span>Cheese Sandwich</span><span>₹89</span></div>
+<div class="menu-item"><span>Chilli Cheese Sandwich</span><span>₹99</span></div>
+<div class="menu-item"><span>Paneer Sandwich</span><span>₹109</span></div>
+<div class="menu-item"><span>Paneer Corn Sandwich</span><span>₹119</span></div>
+
+</div>
+
+<!-- FRIES -->
+
+<div class="menu-card">
+
+<h3>🍟 Fries Factory</h3>
+
+<div class="menu-item"><span>French Fries</span><span>₹89</span></div>
+<div class="menu-item"><span>Peri Peri Fries</span><span>₹109</span></div>
+<div class="menu-item"><span>Masala Fries</span><span>₹99</span></div>
+<div class="menu-item"><span>Cheese Fries</span><span>₹129</span></div>
+
+</div>
+
+<!-- SWEET CORN -->
+
+<div class="menu-card">
+
+<h3>🌽 Sweet Corn Corner</h3>
+
+<div class="menu-item"><span>Masala Corn</span><span>₹79</span></div>
+<div class="menu-item"><span>Butter Corn</span><span>₹89</span></div>
+<div class="menu-item"><span>Cheese Corn</span><span>₹99</span></div>
+<div class="menu-item"><span>Peri Peri Corn</span><span>₹99</span></div>
+
+</div>
+
+<!-- MAGGIE -->
+
+<div class="menu-card">
+
+<h3>🍜 Maggie Station</h3>
+
+<div class="menu-item"><span>Simple Maggie</span><span>₹59</span></div>
+<div class="menu-item"><span>Masala Maggie</span><span>₹79</span></div>
+<div class="menu-item"><span>Veg Maggie</span><span>₹89</span></div>
+<div class="menu-item"><span>Cheese Maggie</span><span>₹99</span></div>
+<div class="menu-item"><span>Paneer Maggie</span><span>₹119</span></div>
+
+</div>
+
+<!-- PATTIES -->
+
+<div class="menu-card">
+
+<h3>🥟 Patties Corner</h3>
+
+<div class="menu-item"><span>Aloo Patties</span><span>₹25</span></div>
+<div class="menu-item"><span>Paneer Patties</span><span>₹35</span></div>
+<div class="menu-item"><span>Cheese Patties</span><span>₹40</span></div>
+<div class="menu-item"><span>Veg Puff</span><span>₹30</span></div>
+
+</div>
+
+<!-- SHAKES -->
+
+<div class="menu-card">
+
+<h3>🥤 Shake Station</h3>
+
+<div class="menu-item"><span>Cold Coffee</span><span>₹99</span></div>
+<div class="menu-item"><span>Vanilla Shake</span><span>₹109</span></div>
+<div class="menu-item"><span>Chocolate Shake</span><span>₹119</span></div>
+<div class="menu-item"><span>Oreo Shake</span><span>₹129</span></div>
+<div class="menu-item"><span>Butterscotch Shake</span><span>₹129</span></div>
+
+</div>
+
+<!-- ICE CREAM -->
+
+<div class="menu-card">
+
+<h3>🍦 Ice Cream Parlour</h3>
+
+<div class="menu-item"><span>Vanilla Scoop</span><span>₹40</span></div>
+<div class="menu-item"><span>Chocolate Scoop</span><span>₹50</span></div>
+<div class="menu-item"><span>Strawberry Scoop</span><span>₹50</span></div>
+<div class="menu-item"><span>Butterscotch Scoop</span><span>₹60</span></div>
+<div class="menu-item"><span>Special Sundae</span><span>₹149</span></div>
+
+</div>
+
+<!-- BEVERAGES -->
+
+<div class="menu-card">
+
+<h3>🥤 Beverages</h3>
+
+<div class="menu-item"><span>Coca Cola</span><span>₹40</span></div>
+<div class="menu-item"><span>Sprite</span><span>₹40</span></div>
+<div class="menu-item"><span>Fanta</span><span>₹40</span></div>
+<div class="menu-item"><span>Mineral Water</span><span>₹20</span></div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="food-festival">
+
+<h2>
+
+🎠 Midnight Food
+<span>Festival</span>
+
+</h2>
+
+<div class="festival-grid">
+
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1600&q=80">
+
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1600&q=80">
+
+<img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1600&q=80">
+
+<img src="https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=1600&q=80">
+
+</div>
+
+</section>
+
+<section id="contact" class="contact-zone">
+
+<div class="contact-card">
+
+<h2>
+
+🍦 Visit Raswanti
+
+</h2>
+
+<p>
+
+Shop No. 21,<br>
+Gandhi Complex,<br>
+Near Kamaniya,<br>
+Kareli,<br>
+Madhya Pradesh 487221
+
+</p>
+
+<br>
+
+<p>
+
+📞 09229808041
+
+</p>
+
+<a href="tel:09229808041" class="call-btn">
+
+Order Now
+
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>RASWANTI</h2>
+
+<p>
+
+Ice Cream • Pizza • Burgers • Sandwiches • Shakes
+
+</p>
+
+</footer>
+
+<a href="tel:09229808041" class="floating-btn">
+
+🍦
+
+</a>
+
+<style>
+
+.market-menu{
+padding:120px 8%;
+background:#FFF8E8;
+}
+
+.menu-header{
+text-align:center;
+margin-bottom:70px;
+}
+
+.menu-header h2{
+font-family:'Fredoka',cursive;
+font-size:5rem;
+color:var(--pink);
+}
+
+.menu-header span{
+color:var(--orange);
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.menu-card{
+background:white;
+padding:30px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.menu-card h3{
+color:var(--pink);
+margin-bottom:20px;
+}
+
+.menu-item{
+display:flex;
+justify-content:space-between;
+padding:12px 0;
+border-bottom:1px dashed #ddd;
+}
+
+.food-festival{
+padding:120px 8%;
+background:white;
+text-align:center;
+}
+
+.food-festival h2{
+font-family:'Fredoka',cursive;
+font-size:5rem;
+color:var(--pink);
+margin-bottom:60px;
+}
+
+.food-festival span{
+color:var(--orange);
+}
+
+.festival-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+
+.festival-grid img{
+width:100%;
+height:320px;
+object-fit:cover;
+border-radius:25px;
+}
+
+.contact-zone{
+padding:120px 8%;
+background:#FFF3F7;
+}
+
+.contact-card{
+background:white;
+padding:70px;
+border-radius:35px;
+text-align:center;
+box-shadow:0 10px 40px rgba(0,0,0,.08);
+}
+
+.contact-card h2{
+font-family:'Fredoka',cursive;
+font-size:4rem;
+color:var(--pink);
+margin-bottom:20px;
+}
+
+.call-btn{
+display:inline-block;
+margin-top:30px;
+padding:18px 45px;
+background:var(--pink);
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:700;
+}
+
+footer{
+background:#5C3D2E;
+padding:60px;
+text-align:center;
+color:white;
+}
+
+footer h2{
+font-family:'Fredoka',cursive;
+font-size:3rem;
+margin-bottom:10px;
+}
+
+.floating-btn{
+position:fixed;
+right:25px;
+bottom:25px;
+width:75px;
+height:75px;
+border-radius:50%;
+background:var(--pink);
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:30px;
+text-decoration:none;
+z-index:9999;
+}
+
+@media(max-width:1000px){
+
+.menu-grid,
+.festival-grid{
+grid-template-columns:1fr;
+}
+
+.menu-header h2,
+.food-festival h2,
+.contact-card h2{
+font-size:3rem;
+}
+
+}
+
+</style>
+
+</body>
+</html>
